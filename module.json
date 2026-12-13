@@ -1,0 +1,47 @@
+{
+  "id": "heroes-unbound-establishing-shot",
+  "title": "Heroes Unbound - Establishing Shot",
+  "description": "Zone maps for the city of Del Rey, filed by district, as Foundry scenes on a 2-metre flat-top hex grid.",
+  "version": "1.3.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "Aldo J. Regalado"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "heroes-unbound-d10",
+        "type": "requires",
+        "compatibility": {
+          "minimum": "9.34.0"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "scenes",
+      "label": "Establishing Shot",
+      "path": "packs/scenes",
+      "type": "Scene",
+      "system": "heroes-unbound-d10",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/AKADragonfly/heroes-unbound-establishing-shot/main/module.json",
+  "download": "https://github.com/AKADragonfly/heroes-unbound-establishing-shot/releases/latest/download/heroes-unbound-establishing-shot.zip",
+  "url": "https://github.com/AKADragonfly/heroes-unbound-establishing-shot",
+  "license": "",
+  "readme": "",
+  "bugs": "",
+  "changelog": ""
+}
