@@ -1,0 +1,22 @@
+{
+  "_id": "6NJlzdQ8nSLBd2fD",
+  "_key": "!folders!6NJlzdQ8nSLBd2fD",
+  "name": "New Town District",
+  "type": "Scene",
+  "folder": "1FcbVNrjYekgUSQo",
+  "sorting": "a",
+  "sort": 200,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "systemId": "heroes-unbound-d10",
+    "systemVersion": "9.31.1",
+    "coreVersion": "13",
+    "createdTime": 1790734557798,
+    "modifiedTime": 1790734557798,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  }
+}

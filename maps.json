@@ -1,0 +1,34 @@
+{
+  "ZONE_1": {
+    "label": "Devil's Den",
+    "src": "modules/heroes-unbound-establishing-shot/assets/maps/zone-1.webp",
+    "thumb": "modules/heroes-unbound-establishing-shot/assets/maps/zone-1-thumb.webp",
+    "width": 5994,
+    "height": 6000,
+    "rows": 60
+  },
+  "ZONE_2": {
+    "label": "Tomorrow District",
+    "src": "modules/heroes-unbound-establishing-shot/assets/maps/zone-2.webp",
+    "thumb": "modules/heroes-unbound-establishing-shot/assets/maps/zone-2-thumb.webp",
+    "width": 8000,
+    "height": 8000,
+    "rows": 80
+  },
+  "ZONE_3": {
+    "label": "La Cruz",
+    "src": "modules/heroes-unbound-establishing-shot/assets/maps/zone-3.webp",
+    "thumb": "modules/heroes-unbound-establishing-shot/assets/maps/zone-3-thumb.webp",
+    "width": 7300,
+    "height": 6600,
+    "rows": 66
+  },
+  "ZONE_4": {
+    "label": "UC Del Rey",
+    "src": "modules/heroes-unbound-establishing-shot/assets/maps/zone-4.webp",
+    "thumb": "modules/heroes-unbound-establishing-shot/assets/maps/zone-4-thumb.webp",
+    "width": 8000,
+    "height": 8000,
+    "rows": 80
+  }
+}

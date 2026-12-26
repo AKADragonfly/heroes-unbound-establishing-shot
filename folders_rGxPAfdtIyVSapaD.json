@@ -1,0 +1,22 @@
+{
+  "_id": "rGxPAfdtIyVSapaD",
+  "_key": "!folders!rGxPAfdtIyVSapaD",
+  "name": "Old Town District",
+  "type": "Scene",
+  "folder": "1FcbVNrjYekgUSQo",
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "systemId": "heroes-unbound-d10",
+    "systemVersion": "9.31.1",
+    "coreVersion": "13",
+    "createdTime": 1790734557798,
+    "modifiedTime": 1790734557798,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "_id": "syRwi6NXiPzbypKq",
+  "_key": "!scenes!syRwi6NXiPzbypKq",
+  "name": "UC Del Rey",
+  "active": false,
+  "navigation": true,
+  "navOrder": 3,
+  "navName": "",
+  "background": {
+    "src": "modules/heroes-unbound-establishing-shot/assets/maps/zone-4.webp",
+    "offsetX": 0,
+    "offsetY": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0,
+    "tint": "#ffffff",
+    "alphaThreshold": 0.75
+  },
+  "foreground": null,
+  "foregroundElevation": 20,
+  "thumb": "modules/heroes-unbound-establishing-shot/assets/maps/zone-4-thumb.webp",
+  "width": 8000,
+  "height": 8000,
+  "padding": 0.25,
+  "initial": null,
+  "backgroundColor": "#999999",
+  "grid": {
+    "type": 5,
+    "size": 100.0,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 1,
+    "units": "hex"
+  },
+  "tokenVision": false,
+  "fog": {
+    "exploration": false,
+    "overlay": null,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": true,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "templates": [],
+  "tiles": [],
+  "walls": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "folder": "6NJlzdQ8nSLBd2fD",
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "heroes-unbound-d10",
+    "systemVersion": "9.31.1",
+    "coreVersion": "13",
+    "createdTime": 1790734557799,
+    "modifiedTime": 1790734557799,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_id": "1FcbVNrjYekgUSQo",
+  "_key": "!folders!1FcbVNrjYekgUSQo",
+  "name": "Del Rey",
+  "type": "Scene",
+  "folder": null,
+  "sorting": "a",
+  "sort": 0,
+  "color": null,
+  "description": "Zone maps for the city of Del Rey.",
+  "flags": {},
+  "_stats": {
+    "systemId": "heroes-unbound-d10",
+    "systemVersion": "9.31.1",
+    "coreVersion": "13",
+    "createdTime": 1790734557798,
+    "modifiedTime": 1790734557798,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  }
+}
