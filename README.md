@@ -67,3 +67,16 @@ send new names to be put in the source instead.
     python3 build_maps.py      # encode WebP from maps_raw/
     python3 build_scenes.py    # emit scene documents to src/scenes/
     node compile.mjs           # pack into packs/scenes (LevelDB)
+
+## Version History
+
+**1.3.0** - Foundry v14
+- Compatible with Foundry v13 and v14; installs and updates from GitHub.
+- No changes to maps, scenes, grid or folders.
+
+## Source
+
+The build source lives in `heroes-unbound-establishing-shot-source/`: the build
+scripts, the original map art (`maps_raw/`) and the scene documents
+(`src/scenes/`). Run the Rebuilding commands from inside that folder. Foundry
+installs from the release zip, so this folder doesn't affect installs or updates.
